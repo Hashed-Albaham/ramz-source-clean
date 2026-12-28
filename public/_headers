@@ -1,0 +1,8 @@
+# الأصول تحمل ?v=<نسخة البناء> في كل رابط (src/lib/build.js)، فالعنوان يتغيّر
+# مع كل نشر. لذلك يمكن تخزينها سنة كاملة بلا خطر نسخة قديمة.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# صور R2: مفتاحها UUID عشوائي لا يتغيّر محتواه أبداً.
+/media/*
+  Cache-Control: public, max-age=31536000, immutable

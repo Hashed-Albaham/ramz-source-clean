@@ -1,0 +1,327 @@
+[
+ {
+  "file": "src/views/admin-content.js",
+  "line": 12,
+  "text": "marketing: 'صفحات التسويق',"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 13,
+  "text": "hosted: 'الصفحات المستضافة',"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 14,
+  "text": "legal: 'الصفحات القانونية',"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 23,
+  "text": "<h1 class=\"page-title\">الإدارة</h1>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 26,
+  "text": "<a class=\"btn btn-ghost\" href=\"/app\">لوحتي</a>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 62,
+  "text": "<span class=\"field-label\">عربي</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 83,
+  "text": "<p class=\"muted small\">كل حقل له نسخة عربية ونسخة إنجليزية. املأ ما تريد؛ الحقل الفارغ يعرض النسخة الأخرى، فالصفحة لا تظهر ناقصة.</p>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 87,
+  "text": "<div class=\"form-actions\"><button class=\"btn btn-primary\" type=\"submit\">حفظ المحتوى</button></div>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 91,
+  "text": "return shell(ctx, { title: 'نصوص الصفحات بلغتين', body, active: 'content' });"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 98,
+  "text": "if (count === 1) return 'خطة واحدة';"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 99,
+  "text": "if (count === 2) return 'خطتان';"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 100,
+  "text": "if (count >= 3 && count <= 10) return `${count} خطط`;"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 101,
+  "text": "return `${count} خطة`;"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 115,
+  "text": "? 'خطة مخصّصة'"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 117,
+  "text": "? 'من البذرة، وعُدّلت بعدها'"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 118,
+  "text": ": 'من البذرة، كما زُرعت')}</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 122,
+  "text": "<span class=\"field-label\">الاسم بالعربية</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 133,
+  "text": "<span class=\"field-label\">الوصف بالعربية</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 143,
+  "text": "<span class=\"field-label\">الميزات بالعربية (سطر لكل ميزة)</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 153,
+  "text": "<span class=\"field-label\">السعر الشهري</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 157,
+  "text": "<span class=\"field-label\">السعر السنوي</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 163,
+  "text": "<span class=\"field-label\">حد الرموز</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 167,
+  "text": "<span class=\"field-label\">حد الأصناف</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 171,
+  "text": "<span class=\"field-label\">حد الصور</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 173,
+  "text": "<span class=\"field-hint muted small\">-1 يعني بلا حد. الصفر يعني لا رفع صور.</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 178,
+  "text": "<span class=\"field-label\">شروط الخطة بالعربية</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 186,
+  "text": "<label class=\"field-inline\"><input type=\"checkbox\" name=\"is_active\" value=\"1\" ${plan.is_active ? 'checked' : ''}> <span>ظاهرة في صفحة الأسعار</span></label>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 187,
+  "text": "<label class=\"field-inline\"><input type=\"checkbox\" name=\"featured\" value=\"1\" ${plan.featured ? 'checked' : ''}> <span>«الأكثر اختياراً» — شارة على بطاقتها في صف"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 188,
+  "text": "<div class=\"form-actions\"><button class=\"btn btn-primary btn-sm\" type=\"submit\">حفظ الخطة</button></div>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 190,
+  "text": "<form class=\"inline-form\" method=\"post\" action=\"/admin/plans/${plan.key}/delete\" onsubmit=\"return confirm('حذف الخطة ${plan.key}؟ لا تُحذف إلا خطة بلا مستخدمين."
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 192,
+  "text": "<button class=\"btn btn-danger-ghost btn-sm\" type=\"submit\">حذف الخطة</button>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 199,
+  "text": "<p class=\"muted small\">${plansCountLabel(plans.length)}. كل خطة تحمل نسختين من الاسم والوصف والميزات، وتظهر لصاحبها بلغته.</p>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 203,
+  "text": "<h2 class=\"sub-title\">خطة جديدة</h2>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 206,
+  "text": "<span class=\"field-label\">المعرّف (حروف إنجليزية صغيرة وأرقام وشرطات)</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 210,
+  "text": "<span class=\"field-label\">الترتيب</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 216,
+  "text": "<span class=\"field-label\">الاسم بالعربية</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 226,
+  "text": "<span class=\"field-label\">السعر الشهري</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 230,
+  "text": "<span class=\"field-label\">السعر السنوي</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 236,
+  "text": "<span class=\"field-label\">حد الرموز</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 240,
+  "text": "<span class=\"field-label\">حد الأصناف</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 244,
+  "text": "<span class=\"field-label\">حد الصور</span>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 248,
+  "text": "<label class=\"field-inline\"><input type=\"checkbox\" name=\"is_active\" value=\"1\" checked> <span>ظاهرة في صفحة الأسعار</span></label>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 249,
+  "text": "<div class=\"form-actions\"><button class=\"btn btn-primary btn-sm\" type=\"submit\">أنشئ الخطة</button></div>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 252,
+  "text": "return shell(ctx, { title: 'الخطط والأسعار بلغتين', body, active: 'plans' });"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 260,
+  "text": "<input class=\"input\" name=\"label_ar\" value=\"${link.label_ar || ''}\" dir=\"rtl\" aria-label=\"التسمية بالعربية\">"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 262,
+  "text": "<input class=\"input\" name=\"url\" value=\"${link.url || ''}\" dir=\"ltr\" aria-label=\"الرابط\">"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 263,
+  "text": "<input class=\"input input-narrow\" name=\"sort_order\" value=\"${link.sort_order ?? 0}\" dir=\"ltr\" aria-label=\"الترتيب\">"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 264,
+  "text": "<label class=\"field-inline\"><input type=\"checkbox\" name=\"is_active\" value=\"1\" ${link.is_active ? 'checked' : ''}> <span>ظاهر</span></label>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 265,
+  "text": "<button class=\"btn btn-primary btn-sm\" type=\"submit\">حفظ</button>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 272,
+  "text": "<h2 class=\"card-title\">إضافة رابط</h2>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 274,
+  "text": "<label class=\"field\"><span class=\"field-label\">التسمية بالعربية</span><input class=\"input\" name=\"label_ar\" dir=\"rtl\"></label>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 279,
+  "text": "<label class=\"field\"><span class=\"field-label\">الرابط</span><input class=\"input\" name=\"url\" dir=\"ltr\" placeholder=\"/privacy\"></label>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 280,
+  "text": "<label class=\"field\"><span class=\"field-label\">الترتيب</span><input class=\"input\" name=\"sort_order\" value=\"0\" dir=\"ltr\"></label>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 282,
+  "text": "<div class=\"form-actions\"><button class=\"btn btn-primary btn-sm\" type=\"submit\">إضافة</button></div>"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 284,
+  "text": "<div class=\"card\"><h2 class=\"card-title\">روابط التذييل</h2>${rows.length ? rows : h`<p class=\"muted\">لا روابط بعد.</p>`}</div>`;"
+ },
+ {
+  "file": "src/views/admin-content.js",
+  "line": 293,
+  "text": "return shell(ctx, { title: 'روابط التذييل بلغتين', body: footerSection(ctx, { links, message }), active: 'content' });"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 128,
+  "text": "<form method=\"post\" action=\"/admin/users/${user.id}/status\" class=\"inline-form\" data-confirm=\"${nextAction === 'suspend' ? 'إيقاف هذا الحساب؟ ستبقى بياناته لكن "
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 132,
+  "text": "<form method=\"post\" action=\"/admin/users/${user.id}/reset\" class=\"inline-form\" data-confirm=\"إنشاء رابط إعادة تعيين كلمة المرور لهذا المستخدم؟\">"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 152,
+  "text": "return shell(ctx, { title: `المستخدمون (${arNum(rows.length)})`, body, active: 'users' });"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 177,
+  "text": "return shell(ctx, { title: `كل الرموز (${arNum(rows.length)})`, body, active: 'codes' });"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 210,
+  "text": "? raw('<span class=\"badge badge-warn\">قيد المراجعة</span>')"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 213,
+  "text": "<form method=\"post\" action=\"/admin/requests/${row.id}/approve\" class=\"inline-form\">${csrfInput(ctx)}<button class=\"btn btn-primary btn-sm\" type=\"submit\">موافقة "
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 214,
+  "text": "<form method=\"post\" action=\"/admin/requests/${row.id}/reject\" class=\"inline-form\">${csrfInput(ctx)}<button class=\"btn btn-ghost btn-sm\" type=\"submit\">رفض</butto"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 251,
+  "text": "<td data-label=\"الإجراء\">${row.action}</td>"
+ },
+ {
+  "file": "src/views/admin.js",
+  "line": 259,
+  "text": "<thead><tr><th scope=\"col\">${t('adm.time')}</th><th scope=\"col\">${t('adm.actor')}</th><th scope=\"col\">الإجراء</th>"
+ }
+]

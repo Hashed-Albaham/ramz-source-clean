@@ -1,0 +1,111 @@
+/* صفحات الروابط والواي فاي على نظام الورق — ملف خارجي (CSP يمنع النمط الداخلي) */
+
+/* ---------- الهيكل المشترك ---------- */
+.pubpage{width:100%;max-width:880px;margin:0 auto;padding:48px 20px;box-sizing:border-box;display:flex;flex-direction:column}
+/* 84px = ارتفاع التذييل المقيس على 1440؛ نطرحه كي لا يزيد scrollHeight عن النافذة */
+@media (min-width:900px){ .pubpage{min-height:calc(100vh - 84px)} }
+/* توسيط رأسي آمن: عند فيض المحتوى يصبح auto صفراً فلا يُقصّ أعلى الصفحة */
+.pubinner{width:100%;margin-block:auto}
+.pubpage-grid{display:grid;grid-template-columns:340px minmax(0,1fr);gap:26px;align-items:start}
+
+.pubhead{display:flex;flex-direction:column;gap:10px}
+.publogo{width:56px;height:56px;border-radius:18px;background:linear-gradient(160deg,#0F766E,#0A5B55);color:#fff;
+  display:grid;place-items:center;font-family:var(--font-display);font-size:22px;font-weight:700}
+.publogo svg{width:26px;height:26px}
+.publabel{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#B4471F;letter-spacing:.08em;margin:0}
+.publabel::before{content:"";width:18px;height:1px;background:#B4471F;display:block}
+.pubh1{font-size:30px;font-weight:700;font-family:var(--font-display);line-height:1.25;color:var(--ink);margin:0}
+.pubsub{font-size:13.5px;line-height:1.6;color:#626C66;margin:0}
+
+/* ---------- بطاقة الهوية ---------- */
+.idcard{background:#fff;border:1px solid #E4DFD5;border-radius:24px;padding:22px;
+  box-shadow:0 6px 18px -10px rgba(18,23,20,.22);display:flex;flex-direction:column;gap:14px}
+.social{display:flex;gap:6px;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid #D3CDC0;display:grid;place-items:center;color:#121714}
+.social svg{width:19px;height:19px}
+
+/* ---------- الأزرار الأساسية ---------- */
+.primary{display:flex;gap:12px;margin:0 0 18px}
+.pbtn{flex:1 1 0;min-width:0;height:76px;border-radius:18px;padding:0 18px;display:flex;align-items:center;gap:12px;text-decoration:none}
+.pbtn .pic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto}
+.pbtn .pic svg{width:20px;height:20px}
+.pbtn .ptxt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pbtn b{font-size:16px;font-weight:700;line-height:1.3}
+.pbtn small{font-size:12px;line-height:1.4}
+.pbtn-teal{background:#0F766E;color:#fff}
+.pbtn-teal .pic{background:rgba(255,255,255,.14)}
+.pbtn-teal small{color:rgba(255,255,255,.78)}
+.pbtn-ink{background:#121714;color:#fff}
+.pbtn-ink .pic{background:rgba(255,255,255,.14)}
+.pbtn-ink small{color:rgba(255,255,255,.72)}
+
+/* ---------- القائمة الثانوية ---------- */
+.seclabel{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:#626C66;margin:0 0 10px}
+.seclabel::after{content:"";flex:1;height:1px;background:#E4DFD5}
+.slist{background:#fff;border:1px solid #E4DFD5;border-radius:18px;margin:0;padding:0;list-style:none;
+  display:grid;grid-template-columns:1fr 1fr}
+.slist li{min-width:0}
+.slist li:nth-child(odd) .srow{border-inline-end:1px solid #E4DFD5}
+.slist li:nth-last-child(-n+2) .srow{border-block-end:0}
+.srow{height:56px;padding:0 14px;display:flex;align-items:center;gap:10px;text-decoration:none;border-block-end:1px solid #E4DFD5}
+.srow .sic{width:30px;height:30px;border-radius:9px;background:#F1EDE4;display:grid;place-items:center;flex:0 0 auto}
+.srow .sic svg{width:16px;height:16px}
+.srow .sname{font-size:13.5px;font-weight:500;color:var(--ink);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srow .sarrow{font-size:12px;color:#626C66;flex:0 0 auto}
+
+/* ---------- الحالة الفارغة ---------- */
+.emptycard{background:#fff;border:1px solid #E4DFD5;border-radius:18px;padding:26px 20px;text-align:center;
+  display:flex;flex-direction:column;align-items:center;gap:10px}
+.emptycard .eic{color:#9AA29C}
+.emptycard .eic svg{width:48px;height:48px}
+.emptycard h2{font-size:16px;font-weight:700;margin:0;color:var(--ink)}
+.emptycard p{font-size:13.5px;line-height:1.6;color:#626C66;margin:0}
+.emptycard .ebtn{height:48px;padding:0 20px;border-radius:12px;background:#fff;border:1px solid #D3CDC0;
+  display:inline-flex;align-items:center;font-size:13.5px;font-weight:500;color:var(--ink);text-decoration:none}
+
+/* ---------- الواي فاي ---------- */
+.wgrid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:26px;align-items:start;margin-top:22px}
+.qrcard{background:#fff;border:1px solid #E4DFD5;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.qrcard .qrimg{width:258px;height:258px;background:#fff}
+.qrcard .qrimg svg{width:100%;height:100%;display:block}
+.qrcard p{font-size:12px;line-height:1.6;color:#626C66;margin:0}
+.wpanel{background:#fff;border:1px solid #E4DFD5;border-radius:24px;overflow:hidden}
+.pwblock{background:linear-gradient(160deg,#E6F2F0,#fff);padding:18px 16px;display:flex;align-items:center;gap:12px;
+  border-block-end:1px solid #E4DFD5}
+.pwblock .pwtext{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pwblock .pwlabel{font-size:12px;font-weight:700;color:#0C665F}
+.pwblock .pwval{font-size:16px;font-weight:700;direction:ltr;text-align:end;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);word-break:break-all}
+.wrow{min-height:77px;padding:14px 16px;display:flex;align-items:center;gap:12px;border-block-end:1px solid #E4DFD5}
+.wrow:last-child{border-block-end:0}
+.wrow .wtext{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.wrow dt{font-size:12px;font-weight:400;color:#626C66}
+.wrow dd{margin:0;font-size:16px;font-weight:700;color:var(--ink);direction:ltr;text-align:end}
+.copybtn{width:44px;height:44px;border-radius:12px;border:1px solid #D3CDC0;background:#fff;display:grid;place-items:center;color:#121714;flex:0 0 auto;cursor:pointer}
+.copybtn svg{width:18px;height:18px}
+.wopen{margin:0;padding:16px;font-size:13.5px;line-height:1.6;color:#626C66}
+.steps{background:#fff;border:1px solid #E4DFD5;border-radius:18px;padding:16px;margin:16px 0 0}
+.steps ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.steps li{display:flex;align-items:flex-start;gap:10px;font-size:12px;line-height:1.6;color:var(--ink)}
+.steps .sn{width:20px;height:20px;border-radius:50%;background:#F1EDE4;display:grid;place-items:center;
+  font-size:12px;font-weight:700;flex:0 0 auto}
+
+/* ---------- الاستجابة ---------- */
+@media (max-width:899px){
+  .pubpage{max-width:560px}
+  .pubpage-grid,.wgrid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .publogo{width:68px;height:68px;border-radius:22px}
+  .publogo svg{width:30px;height:30px}
+  .qrcard{align-items:center}
+  .qrcard .qrimg{width:100%;height:auto;aspect-ratio:1}
+}
+@media (max-width:699px){
+  .pubpage{padding-block:24px}
+  .slist{grid-template-columns:minmax(0,1fr)}
+  .slist li:nth-child(odd) .srow{border-inline-end:0}
+  .slist li:nth-last-child(-n+2) .srow{border-block-end:1px solid #E4DFD5}
+  .slist li:last-child .srow{border-block-end:0}
+}
+@media (max-width:619px){
+  .primary{flex-direction:column;gap:10px}
+  .pbtn{flex:0 0 auto;width:100%;height:76px}
+}

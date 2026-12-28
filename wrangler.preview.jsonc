@@ -1,0 +1,26 @@
+{
+  // المجدول نفسه المجدول في الإنتاج: بدونه لم تُنفَّذ مهمة الصيانة على
+  // المعاينة ولا مرة (لا إيقاف زائد بعد المهلة، ولا تذكيرات انتهاء).
+  "triggers": { "crons": ["17 2 * * *"] },
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ramz-qr-preview",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "assets": { "directory": "./public" },
+  "observability": { "enabled": true },
+  "vars": {
+    "APP_BASE_URL": "https://ramz-qr-preview.hashedhassanzaeed222.workers.dev",
+    "ADMIN_EMAIL": "demo@example.com",
+    "MAIL_FROM": "Ramz <no-reply@ramz.page>",
+    "MAIL_PROVIDER": ""
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ramz-db-preview",
+      "database_id": "645bc950-61dd-47bb-b4f3-fc331ffd8a46",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "ramz-media-preview" }]
+}

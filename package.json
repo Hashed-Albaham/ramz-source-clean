@@ -1,0 +1,26 @@
+{
+  "name": "ramz-qr",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "منصة رموز QR على Cloudflare Workers: روابط، قوائم طعام، بطاقات، صفحات روابط، واي فاي، وvCard.",
+  "scripts": {
+    "dev": "wrangler d1 migrations apply DB --local && wrangler dev",
+    "deploy": "node scripts/check-thumbs.mjs ${DEPLOY_BASE_URL:-https://ramz.page} && node scripts/deploy-check.mjs --config wrangler.jsonc --base ${DEPLOY_BASE_URL}",
+    "migrate:local": "wrangler d1 migrations apply DB --local",
+    "migrate:remote": "wrangler d1 migrations apply DB --remote",
+    "test": "node test/smoke.mjs",
+    "deploy:preview": "node scripts/check-thumbs.mjs https://ramz-qr-preview.hashedhassanzaeed222.workers.dev && node scripts/deploy-check.mjs --config wrangler.preview.jsonc --base https://ramz-qr-preview.hashedhassanzaeed222.workers.dev",
+    "deploy:gate": "node scripts/deploy-check.mjs --config wrangler.jsonc --base ${DEPLOY_BASE_URL} --gate-only",
+    "thumbs:check": "node scripts/check-thumbs.mjs"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.13.19",
+    "qrcode-generator": "^1.4.4"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "wrangler": "^4.177.0"
+  }
+}

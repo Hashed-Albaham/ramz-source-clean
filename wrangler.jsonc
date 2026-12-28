@@ -1,0 +1,52 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ramz-qr",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public"
+  },
+  // السجلات: بلا سجل استدعاء لكل طلب. حصة Workers Logs المجانية 0.5 غيغا/يوم،
+  // وسجل استدعاء لكل طلب يستهلكها مع أول زيادة في الزيارات. نُبقي سجلاتنا
+  // الخاصة (أخطاء وتحذيرات) كاملة، ونقرأ عدد الطلبات والأخطاء وزمن المعالج
+  // من مقاييس Workers وحدها، وهي مجانية ومنفصلة عن السجلات.
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": false,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "APP_BASE_URL": "https://ramz.page",
+    // علامة البيئة: مع production لا يُشغَّل إنشاء المخطط داخل الطلب، لأن
+    // الترحيلات هي مصدر المخطط في الإنتاج. التطوير المحلي يضبط ENVIRONMENT=dev
+    // في .dev.vars.
+    "ENVIRONMENT": "production",
+    "ADMIN_EMAIL": "Hashedhassanzaeed222@gmail.com",
+    // معرّف عميل جوجل ليس سراً ويوضع هنا. السرّ GOOGLE_CLIENT_SECRET يُضاف
+    // بأمر: npx wrangler secret put GOOGLE_CLIENT_SECRET
+    // مرسل الرسائل، مثل: "رمز <no-reply@yourdomain.com>". المفتاح RESEND_API_KEY سرّ.
+    "MAIL_FROM": "Ramz <no-reply@ramz.page>"
+  },
+  // Cron يومي واحد: الترحيل اليومي للمسحات وحذف الخام الأقدم من ٩٠ يوماً.
+  // 02:17 UTC ساعة هادئة، والحد المجاني يسمح بخمسة مؤقتات.
+  "triggers": {
+    "crons": ["17 2 * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ramz-db",
+      "database_id": "0a0b7f8c-14f5-40bb-b94a-920b1683cbc6",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "ramz-media"
+    }
+  ]
+}
